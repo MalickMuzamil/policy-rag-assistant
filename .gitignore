@@ -1,0 +1,54 @@
+# ── Secrets ──────────────────────────────────────────────────────────────────
+.env
+*.key
+*.pem
+
+# ── Python ───────────────────────────────────────────────────────────────────
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.Python
+*.egg-info/
+dist/
+build/
+.eggs/
+pip-wheel-metadata/
+
+# ── Virtual environments ──────────────────────────────────────────────────────
+.venv/
+venv/
+env/
+ENV/
+
+# ── RAG pipeline cache ────────────────────────────────────────────────────────
+data/.embedding_cache.pkl
+
+# ── Evaluation output ─────────────────────────────────────────────────────────
+evaluation_results.csv
+evaluation_results_no_claude_md.csv
+
+# ── Sentence-Transformers model cache ─────────────────────────────────────────
+.cache/
+~/.cache/huggingface/
+
+# ── Jupyter ───────────────────────────────────────────────────────────────────
+.ipynb_checkpoints/
+*.ipynb
+
+# ── OS noise ──────────────────────────────────────────────────────────────────
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# ── IDEs ──────────────────────────────────────────────────────────────────────
+.vscode/
+.idea/
+*.suo
+*.user
+
+# ── Logs & temp ───────────────────────────────────────────────────────────────
+*.log
+*.tmp
+*.bak
+fill_odp.py
